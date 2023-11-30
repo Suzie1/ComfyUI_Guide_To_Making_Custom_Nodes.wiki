@@ -1,1 +1,1 @@
-# 🧩 Guide To Making Custom Nodes in ComfyUI Wiki
+# 🧩 Guide To Making Custom Nodes in ComfyUI
