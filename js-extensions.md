@@ -1,3 +1,5 @@
+ComfyUI_windows_portable\ComfyUI\web\extensions
+
 js extensions are useful for things like
 * dynamic widgets
 * dynamic inputs or outputs
