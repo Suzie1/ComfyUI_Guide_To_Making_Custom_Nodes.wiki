@@ -2,6 +2,8 @@ The \_\_init\_\_.py file is used to launch the custom nodes. It controls which n
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/6d67db43-96d9-4b8c-85fe-049ae62afff3)
 
+The file has the following structue:
+
 ***
 
 ### import statements
@@ -54,15 +56,17 @@ NODE_DISPLAY_NAME_MAPPINGS = {
 The node display name can include emojis.
 
 ***
-### print statement (optional)
+### print statements (optional)
 
-A print statement can be included to display a loading message in the ComfyUI log screen.
+Print statements can be included to display a loading message in the ComfyUI log screen.
 
 `print("\033[34mComfyroll Custom Nodes: \033[92mLoaded\033[0m")`
 
 The print statement can display color text.
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/5185d5d0-4ca7-44a5-abce-2d876fe2f877)
+
+Take care not to spam messages. Excessive messages may be annoying to users.
 
 ***
 ### other code (optional)
