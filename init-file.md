@@ -28,11 +28,11 @@ The node display name can include emojis.
 ***
 ### print statement
 
-A print statement can be included to display a message in the ComfyUI log screen.
+A print statement can be included to display a loading message in the ComfyUI log screen.
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/74d879d1-4e84-41ae-8e4c-9de97e070b78)
 
-print("\033[34mComfyroll Custom Nodes: \033[92mLoaded\033[0m")
+> print("\033[34mComfyroll Custom Nodes: \033[92mLoaded\033[0m")
 
 The print statement can display color text.
 
