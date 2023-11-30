@@ -8,10 +8,10 @@ This folder may contain multiple nodes files.
 ***
 ### workflows folder
 
-Demo workflows may be included here.
+Demo comfyui workflows may be included here.
 
 ***
-### js folder
+### web or js folder
 
 js apps may be included here.
 
