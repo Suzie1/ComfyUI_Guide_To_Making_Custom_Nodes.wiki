@@ -1,4 +1,4 @@
-The \_\_init\_\_.py file is used to launch the custom nodes. It controls which nodes will be imported.
+The `__init__.py` file is used to launch the custom nodes. It controls which nodes will be imported.
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/6d67db43-96d9-4b8c-85fe-049ae62afff3)
 
@@ -24,7 +24,7 @@ This example imports the node classes from two files in the nodes subfolder.
 
 The node class mappings section maps node names to node classes.
 
-e.g. name CR Latent Batch Size to class CR_LatentBatchSize
+e.g. name `CR Latent Batch Size` to class `CR_LatentBatchSize`
 
 ```
 LIVE_NODE_CLASS_MAPPINGS = {
@@ -41,7 +41,9 @@ If no node display name mappings are used, then it will also be the name used on
 ***
 ### NODE_DISPLAY_NAME_MAPPINGS (optional)
 
-The node display name mappings section maps node names  (e.g. **CR Latent Batch Size**) to display names (e.g. ⚙️ CR Latent Batch Size).
+The node display name mappings section maps node names to display names.
+
+e.g. name `CR Latent Batch Size` to class `⚙️ CR Latent Batch Size`
 
 ```
 NODE_DISPLAY_NAME_MAPPINGS = {
