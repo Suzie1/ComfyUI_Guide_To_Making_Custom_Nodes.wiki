@@ -1,10 +1,25 @@
-nodes folder
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/c60e5869-4433-4016-9de6-30cd891956eb)
+
+### nodes folder
+
+This folder may contain multiple nodes files.
+
 ***
-workflows folder
+### workflows folder
+
+Demo workflows may be included here.
+
 ***
-js folder
+### js folder
+
+js apps may be included here.
+
 ***
-other folders
+### other folders
+
+Other folders could be included, for example:
+
 * images
 * fonts
 * styles
