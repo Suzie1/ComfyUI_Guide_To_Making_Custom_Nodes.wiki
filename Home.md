@@ -9,6 +9,7 @@
 * [Adding Emojis 🎨](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Adding-Emojis-%F0%9F%8E%A8)
 * [README file](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/README-file)
 * [Making a Wiki](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Making-a-Wiki)
+* [ComfyUI Manager](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/ComfyUI-Manager)
 
 __Example custom node for switching between two latent inputs__
 
