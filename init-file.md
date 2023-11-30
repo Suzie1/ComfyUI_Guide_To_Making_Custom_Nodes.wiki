@@ -55,6 +55,6 @@ A print statement can be included to display a loading message in the ComfyUI lo
 
 The print statement can display color text.
 
-![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/d0a0475c-1a65-4280-bb78-9930322feefe)
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/5185d5d0-4ca7-44a5-abce-2d876fe2f877)
 
 
