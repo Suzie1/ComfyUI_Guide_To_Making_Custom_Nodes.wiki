@@ -24,7 +24,6 @@ e.g. name CR Latent Batch Size to class CR_LatentBatchSize
 
 ```
 LIVE_NODE_CLASS_MAPPINGS = {
-    ### Misc Nodes
     "CR Image Output": CR_ImageOutput,
     "CR Integer Multiple": CR_IntegerMultipleOf,
     "CR Latent Batch Size": CR_LatentBatchSize,   
@@ -42,7 +41,6 @@ The node display name mappings section maps node names  (e.g. **CR Latent Batch 
 
 ```
 NODE_DISPLAY_NAME_MAPPINGS = {
-    ### Misc Nodes
     "CR Image Output": "💾 CR Image Output",
     "CR Integer Multiple": "⚙️ CR Integer Multiple",
     "CR Latent Batch Size": "⚙️ CR Latent Batch Size",
