@@ -45,7 +45,7 @@ A. If the custom nodes are in a public github project and properly setup then th
 
 Q. Do I need js event handlers and apps?
 
-A. js extensions are useful for things like
+A. For most nodes they are not needed. js extensions can be useful for things like:
 * dynamic widgets
 * dynamic inputs or outputs
 * color pickers
