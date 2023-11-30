@@ -1,12 +1,36 @@
+Q. What skills do I need to make custom nodes?
+
+A. Basic python should be enough to get started. A knowledge of js would also be very useful for making js extensions to your node pack.
+
+***
+
 Q. Can a node pack contain 1 node?
 
 A. Yes, it can contain any numbers of nodes
 
 ***
 
-Q. Do I need a Github project?
+Q. How many python files do I need for my node pack?
 
-A. It is recommended to create a project because it will facilitate installations via ComfyUI Manager. It is also useful for collaborative work and pull requests.
+A. Normally you will need at least two files, one for the init and one for the nodes. It is possible to combine the init and nodes in a single file but this may be difficult to mange if your node pack grows. You can create as many filed and folders as you need and use your init file to manage them.
+
+***
+
+Q. Should do I put my custom nodes in a folder?
+
+A. The folder will be automatically be created from your GitHub project. The folder name will be the same as your github project name.
+
+***
+
+Q. Do I need a github project?
+
+A. It is recommended to create a project because it will facilitate installations via ComfyUI Manager. It is also useful for collaborative work and pull requests. It is possible to distribute nodes on sites like CivitAI but it is harder for 
+
+***
+
+Q. How do I add my nodes on ComfyUI Manager?
+
+A. If the custom nodes are in a public github project and properly setup then they should be automatically picked up by ComfyUI Manager.
 
 ***
 
