@@ -36,7 +36,7 @@ The node name is the name that will appear in the ComfyUI node search.
 If no node display name mappings are used, then it will also be the name used on the node.
 
 ***
-### NODE_DISPLAY_NAME_MAPPINGS
+### NODE_DISPLAY_NAME_MAPPINGS (optional)
 
 The node display name mappings section maps node names  (e.g. **CR Latent Batch Size**) to display names (e.g. ⚙️ CR Latent Batch Size).
 
@@ -54,7 +54,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
 The node display name can include emojis.
 
 ***
-### print statement
+### print statement (optional)
 
 A print statement can be included to display a loading message in the ComfyUI log screen.
 
@@ -65,6 +65,8 @@ The print statement can display color text.
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/5185d5d0-4ca7-44a5-abce-2d876fe2f877)
 
 ***
-### other code
+### other code (optional)
 
-Other code may be included in the \_\_init\_\_ file. For example code to install libraries or to launch js apps could be include. 
+Other code may be included in the \_\_init\_\_ file.
+
+For example code to install libraries or to launch js apps could be included. 
