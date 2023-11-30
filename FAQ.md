@@ -4,9 +4,18 @@ A. Basic python should be enough to get started. A knowledge of js would also be
 
 ***
 
+Q. What tools do I need to make custom nodes?
+
+A. The following would be useful:
+* Notepad++
+* GitHub Desktop
+* Visual Studio Code (VS Code)
+
+***
+
 Q. Can a node pack contain 1 node?
 
-A. Yes, it can contain any numbers of nodes
+A. Yes, it can contain any numbers of nodes.
 
 ***
 
@@ -18,7 +27,7 @@ A. Normally you will need at least two files, one for the init and one for the n
 
 Q. Should do I put my custom nodes in a folder?
 
-A. The folder will be automatically be created from your GitHub project. The folder name will be the same as your github project name.
+A. The folder will be automatically be created from your GitHub project. The folder name will be the same as your github project name. ComfyUI Manager will automatically import from your main branch.
 
 ***
 
