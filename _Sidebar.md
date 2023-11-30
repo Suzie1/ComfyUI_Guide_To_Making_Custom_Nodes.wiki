@@ -1,5 +1,6 @@
 * [FAQ](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/FAQ)
 * [Resources](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Resources)
+* [Development Tips](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Development-Tips)
 * [Node Overview](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Node-Overview)
 > * [Output Nodes](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Output-Nodes)
 > * [Stacker Nodes](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Stacker-Nodes)
