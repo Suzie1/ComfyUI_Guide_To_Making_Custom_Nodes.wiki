@@ -15,19 +15,19 @@ A. The following would be useful:
 
 Q. Can a node pack contain 1 node?
 
-A. Yes, it can contain any numbers of nodes.
+A. Yes, it can contain any number of nodes.
 
 ***
 
 Q. How many python files do I need for my node pack?
 
-A. Normally you will need at least two files, one for the init and one for the nodes. It is possible to combine the init and nodes in a single file but this may be difficult to mange if your node pack grows. You can create as many filed and folders as you need and use your init file to manage them.
+A. Normally you will need at least two files, one for the init and one for the nodes. It is possible to combine the init and nodes in a single file but this may be difficult to manage if your node pack grows. You can create as many files and folders as you need and use your init file to manage them.
 
 ***
 
 Q. Should do I put my custom nodes in a folder?
 
-A. The folder will be automatically be created from your GitHub project. The folder name will be the same as your github project name. ComfyUI Manager will automatically import from your main branch.
+A. The folder will be automatically created from your github project. The folder name will be the same as your github project name. ComfyUI Manager will automatically import from your main branch.
 
 ***
 
