@@ -1,6 +1,6 @@
 Q. What skills do I need to make custom nodes?
 
-A. Basic python should be enough to get started. A knowledge of js would also be very useful for making js extensions to your node pack.
+A. Beginners level python should be enough to get you started. A knowledge of js would also be very useful for making js extensions for your node pack.
 
 ***
 
