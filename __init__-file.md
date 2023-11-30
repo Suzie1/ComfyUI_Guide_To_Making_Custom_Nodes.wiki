@@ -1,4 +1,6 @@
-The \_\_init\_\_ file is used to launch the custom nodes. It controls which nodes will be imported.
+The \_\_init\_\_.py file is used to launch the custom nodes. It controls which nodes will be imported.
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/6d67db43-96d9-4b8c-85fe-049ae62afff3)
 
 ### import statements
 
