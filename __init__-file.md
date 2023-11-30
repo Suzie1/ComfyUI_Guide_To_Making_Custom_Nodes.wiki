@@ -1,14 +1,17 @@
+The \_\_init\_\_ file is used to launch the custom nodes. It controls which nodes will be imported.
+
 ### import statements
 
 The import section is used to import classes from the node files.
 
 ```
-from .nodes.nodes import *
 from .nodes.lora import *
 from .nodes.controlnet import *
 ```
 
-This example imports the node classes from files in the nodes subfolder.
+This example imports the node classes from two files in the nodes subfolder.
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/d48b013e-a7f5-48d5-8bd7-8e372011ee73)
 
 ***
 ### NODE_CLASS_MAPPINGS
@@ -23,7 +26,8 @@ LIVE_NODE_CLASS_MAPPINGS = {
     "CR Image Output": CR_ImageOutput,
     "CR Integer Multiple": CR_IntegerMultipleOf,
     "CR Latent Batch Size": CR_LatentBatchSize,   
-    "CR Seed": CR_Seed}
+    "CR Seed": CR_Seed
+}
 ```
 
 The node name is the name that will appear in the ComfyUI node search.
@@ -40,7 +44,8 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "CR Image Output": "💾 CR Image Output",
     "CR Integer Multiple": "⚙️ CR Integer Multiple",
     "CR Latent Batch Size": "⚙️ CR Latent Batch Size",
-    "CR Seed": "🌱 CR Seed"}
+    "CR Seed": "🌱 CR Seed"
+}
 
 ```
 
@@ -57,4 +62,7 @@ The print statement can display color text.
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/5185d5d0-4ca7-44a5-abce-2d876fe2f877)
 
+***
+### other code
 
+Other code may be included in the \_\_init\_\_ file. For example code to install libraries or to launch js apps could be include. 
