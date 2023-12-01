@@ -1,4 +1,4 @@
-Official ComfYUI Resources:
+Official ComfyUI Resources:
 
 * [comfyanonymous ComfyUI examples](https://github.com/comfyanonymous/ComfyUI_examples)
 
