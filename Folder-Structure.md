@@ -22,12 +22,18 @@ Demo comfyui workflows may be included here.
 js apps may be included here.
 
 ***
-### other folders
+### images folders
 
-Other folders could be included, for example:
+An images folder could contain images with embedded workflows or reference images showing all the nodes in the node pack.
 
-* images
-* fonts
-* styles
+***
+### fonts folders
+
+A fonts folder could be useful if you have nodes that generate images with overlay text. E.g. annotations on XY grids.
+
+***
+### styles folder
+
+A  styles folder could be useful if you have nodes used to generate prompt styles. The folder could be used for the json files containing the style definitions.
 
 
