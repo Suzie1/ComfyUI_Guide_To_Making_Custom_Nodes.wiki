@@ -7,7 +7,7 @@
 
 ## [comfyanonymous ComfyUI examples](https://github.com/comfyanonymous/ComfyUI_examples)
 
-![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/129776d1-3d69-4061-8e9c-f3cd4dc2fd05)
+This repo contains examples of what is achievable with ComfyUI. 
 
 ## [comfy workflows](https://comfyworkflows.com)
 
