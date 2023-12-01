@@ -11,7 +11,10 @@ Examples of node packs using emojis include:
 * https://github.com/alt-key-project/comfyui-dream-project
 * https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved
 
-There are several ways these can be configured in ComfyUI. The Comfyroll method is described below:
+***
+## How to add emojis on your nodes
+
+There are several ways emojis can be configured in ComfyUI. The Comfyroll method is described below:
 
 ### Steps
 
