@@ -21,7 +21,7 @@ https://github.com/TinyTerra/ComfyUI_tinyterraNodes
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/0021a5aa-b92b-4a3c-b787-fa9d1a48ced4)
 
-The widgets displayed depend on the image_output option selected.
+In this example, the widgets displayed depend on the image_output option selected.
 
 ***
 ### Dynamic Inputs
@@ -32,7 +32,7 @@ https://github.com/ltdrdata/ComfyUI-Impact-Pack
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/bcd1c624-8df2-429b-bc81-eb655b37097b)
 
-In this case, the number of inputs depend on the number od images connected.
+In this example, the number of inputs depend on the number od images connected.
 
 ***
 ### Combo Subfolders
@@ -42,6 +42,8 @@ Example of combo subfolders used on pythongosssss nodes.
 https://github.com/pythongosssss/ComfyUI-Custom-Scripts
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/af64322b-d294-407e-beaa-5c6c23d3bfbb)
+
+In this example, clicking on the widget will display subfolders in the \ComfyUI_windows_portable\ComfyUI\models\checkpoints folder.
 
 ***
 ### Color Picker
