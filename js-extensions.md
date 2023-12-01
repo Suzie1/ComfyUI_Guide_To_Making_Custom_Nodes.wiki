@@ -56,7 +56,7 @@ https://github.com/melMass/comfy_mtb
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/767c0c34-1bfb-445e-9de3-285448a2d258)
 
-The color button opens the following popup.
+In this example, clicking on the color button opens the following popup.
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/a91c5ae9-32cf-4187-a3c1-604e6fcdb680)
 
