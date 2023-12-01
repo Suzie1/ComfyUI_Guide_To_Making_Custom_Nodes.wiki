@@ -2,6 +2,10 @@ Official ComfyUI Resources:
 
 * [comfyanonymous ComfyUI examples](https://github.com/comfyanonymous/ComfyUI_examples)
 
+Community Resources:
+
+* [ComfyUI Community Docs](https://blenderneko.github.io/ComfyUI-docs/)
+
 Popular Sites:
 
 * [comfy workflows](https://comfyworkflows.com)
