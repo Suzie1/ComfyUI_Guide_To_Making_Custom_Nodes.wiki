@@ -51,7 +51,7 @@ Change to:
 CATEGORY = icons.get("Comfyroll/Aspect Ratio")
 ```
 
-4. Add the emoji in DISPLAY_NAME_MAPPINGS in the int file.
+4. Add the emoji in DISPLAY_NAME_MAPPINGS in the \_\_init\_\_ file.
 
 ```
 NODE_DISPLAY_NAME_MAPPINGS = {
