@@ -1,7 +1,19 @@
+Official ComfYUI Resources:
+
 * [comfyanonymous ComfyUI examples](https://github.com/comfyanonymous/ComfyUI_examples)
+
+Popular Sites:
+
 * [comfy workflows](https://comfyworkflows.com)
 * [openart.ai workflows](https://openart.ai/workflows/dev?sort=latest)
 * [rundiffusion comfyui workflows](https://rundiffusion.com/comfyui-workflows)
+
+CivitAI workflow creators:
+
+* [Searge](https://civitai.com/user/searge)
+* [Akatsuzi](https://civitai.com/user/Akatsuzi)
+* [Grockster](https://civitai.com/user/Grockster)
+* [Winston_Woof](https://civitai.com/models/138397/winstons-workflow-collection)
 
 ***
 
