@@ -1,7 +1,7 @@
 ## [ComfyUI Manager](https://github.com/ltdrdata/ComfyUI-Manager)
 
-![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/c88c4448-b5ef-4901-aaf3-6da66337b916)
+ComfyUI-Manager is an extension designed to enhance the usability of [ComfyUI](https://github.com/comfyanonymous/ComfyUI). It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.
 
 ## [Comfy Custom Node How-To](https://github.com/chrisgoringe/Comfy-Custom-Node-How-To)
 
-![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/3b148eb4-49f9-416e-ac0d-4f4345e89c02)
+An unofficial, practical, collaborative Q&A to getting started developing custom nodes for ComfyUI.
