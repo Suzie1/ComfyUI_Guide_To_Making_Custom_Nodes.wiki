@@ -1,17 +1,14 @@
 WIP Outline Page
 
-MODEL
 
-LORA
-
-VAE
-
-CONDITIONING
-
-LATENT
-
-IMAGE
-
-STRING
+| Data Type | Description |
+| --- | --- |
+| MODEL | |
+| LORA | |
+| VAE | |
+| CONDITIONING | |
+| LATENT | |
+| IMAGE | |
+| STRING | |
 
 
