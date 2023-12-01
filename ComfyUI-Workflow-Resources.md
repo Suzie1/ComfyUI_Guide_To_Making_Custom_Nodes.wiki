@@ -15,6 +15,11 @@ CivitAI workflow creators:
 * [Grockster](https://civitai.com/user/Grockster)
 * [Winston_Woof](https://civitai.com/user/Winston_Woof)
 
+YouTube Channels:
+* [Olivio Sarikas](https://www.youtube.com/@OlivioSarikas)
+* [Scott Detweiler](https://www.youtube.com/@sedetweiler)
+* [Grockster](https://www.youtube.com/@GrocksterRox)
+
 ***
 
 ## [comfyanonymous ComfyUI examples](https://github.com/comfyanonymous/ComfyUI_examples)
