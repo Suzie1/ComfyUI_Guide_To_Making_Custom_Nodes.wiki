@@ -1,12 +1,12 @@
-Official ComfyUI Resources:
+Official ComfyUI resources:
 
 * [comfyanonymous ComfyUI examples](https://github.com/comfyanonymous/ComfyUI_examples)
 
-Community Resources:
+Community resources:
 
 * [ComfyUI Community Docs](https://blenderneko.github.io/ComfyUI-docs/)
 
-Popular Sites:
+Popular sites:
 
 * [comfy workflows](https://comfyworkflows.com)
 * [openart.ai workflows](https://openart.ai/workflows/dev?sort=latest)
@@ -19,7 +19,7 @@ CivitAI workflow creators:
 * [Grockster](https://civitai.com/user/Grockster)
 * [Winston_Woof](https://civitai.com/user/Winston_Woof)
 
-YouTube Channels:
+YouTube channels:
 * [Olivio Sarikas](https://www.youtube.com/@OlivioSarikas)
 * [Scott Detweiler](https://www.youtube.com/@sedetweiler)
 * [Grockster](https://www.youtube.com/@GrocksterRox)
