@@ -24,16 +24,16 @@ js apps may be included here.
 ***
 ### images folders
 
-An images folder could contain images with embedded workflows or reference images showing all the nodes in the node pack.
+An `images` folder could contain images with embedded workflows or reference images showing all the nodes in the node pack.
 
 ***
 ### fonts folders
 
-A fonts folder could be useful if you have nodes that generate images with overlay text. E.g. annotations on XY grids.
+A `fonts` folder could be useful if you have nodes that generate images with overlay text. E.g. annotations on XY grids.
 
 ***
 ### styles folder
 
-A  styles folder could be useful if you have nodes used to generate prompt styles. The folder could be used for the json files containing the style definitions.
+A  `styles` folder could be useful if you have nodes used to generate prompt styles. The folder could be used for the json files containing the style definitions.
 
 
