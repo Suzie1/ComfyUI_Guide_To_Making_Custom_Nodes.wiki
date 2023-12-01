@@ -13,7 +13,7 @@ CivitAI workflow creators:
 * [Searge](https://civitai.com/user/searge)
 * [Akatsuzi](https://civitai.com/user/Akatsuzi)
 * [Grockster](https://civitai.com/user/Grockster)
-* [Winston_Woof](https://civitai.com/models/138397/winstons-workflow-collection)
+* [Winston_Woof](https://civitai.com/user/Winston_Woof)
 
 ***
 
