@@ -4,7 +4,7 @@ js extensions are useful for things like
 * dynamic inputs
 * combos subfolders
 * color pickers
-* canvas apps (e.g. real time painting or OpenPose manipulation)
+* canvas apps (e.g. OpenPose manipulation)
 
 js extensions are installed in:
 
