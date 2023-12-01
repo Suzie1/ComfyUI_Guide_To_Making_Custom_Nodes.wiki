@@ -24,6 +24,9 @@ YouTube channels:
 * [Scott Detweiler](https://www.youtube.com/@sedetweiler)
 * [Grockster](https://www.youtube.com/@GrocksterRox)
 
+Social media:
+* [Reddit r/comfyui](https://www.reddit.com/r/comfyui/)
+
 ***
 
 ## [comfy workflows](https://comfyworkflows.com)
