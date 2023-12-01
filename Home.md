@@ -1,7 +1,7 @@
 # 🧩 Guide To Making Custom Nodes in ComfyUI
 
 * [FAQ](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/FAQ)
-* [Workflow Resources](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Workflow-Resources)
+* [ComfyUI Workflow Resources](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/ComfyUI-Workflow-Resources)
 * [Development Tips](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Development-Tips)
 * [Node Overview](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Node-Overview)
 * [init File](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/init-file)
