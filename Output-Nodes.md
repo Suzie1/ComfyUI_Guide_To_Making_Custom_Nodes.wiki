@@ -21,3 +21,16 @@ To make an output node include the following lines in the node class.
     RETURN_TYPES = ()
     OUTPUT_NODE = True
 ```
+
+The return statement should look like this if there is no UI output.
+
+
+```
+    return {}
+```
+
+The return statement could look like this if there is image output to the UI.
+
+```
+    return {"ui": {"images": results}, "result": (image,)}
+```
