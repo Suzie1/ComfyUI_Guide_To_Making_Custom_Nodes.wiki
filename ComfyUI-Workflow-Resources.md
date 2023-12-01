@@ -22,10 +22,6 @@ YouTube Channels:
 
 ***
 
-## [comfyanonymous ComfyUI examples](https://github.com/comfyanonymous/ComfyUI_examples)
-
-This repo contains examples of what is achievable with ComfyUI. 
-
 ## [comfy workflows](https://comfyworkflows.com)
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/0867636f-00fb-43ab-9ef6-8f5370bda5cb)
