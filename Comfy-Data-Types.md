@@ -10,5 +10,7 @@ WIP Outline Page
 | LATENT | |
 | IMAGE | |
 | STRING | |
+| COMBO | |
+| ANY | |
 
 
