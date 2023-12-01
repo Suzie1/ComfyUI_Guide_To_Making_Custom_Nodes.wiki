@@ -67,4 +67,11 @@ The category menu will also show emojis for the node:
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/fa3e1a9c-55c6-4b8e-aede-ab8e8b860d53)
 
+***
+
+AnimDiff uses a slightly simpler method for creating categories. It doesn't use a categories.py file, but includes the emojis directly in the CATEGORY.
+
+```
+CATEGORY = "Animate Diff 🎭🅐🅓"
+```
 
