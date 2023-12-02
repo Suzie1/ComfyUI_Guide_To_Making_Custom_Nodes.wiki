@@ -5,3 +5,7 @@ ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It
 ## [Comfy Custom Node How-To](https://github.com/chrisgoringe/Comfy-Custom-Node-How-To)
 
 An unofficial, practical, collaborative Q&A to getting started developing custom nodes for ComfyUI.
+
+## [comfyUI-extension-tutorials](https://github.com/ltdrdata/ComfyUI-extension-tutorials)
+
+Impact Pack tutorials by DrLtData.
