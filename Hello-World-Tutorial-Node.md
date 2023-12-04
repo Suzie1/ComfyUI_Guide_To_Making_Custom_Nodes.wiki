@@ -5,7 +5,7 @@ In this tutorial, we are going to build the Hello World node below
 ### Steps
 
 1. Make a file called `node.py`
-2. Open the file in Notepad++ or an IDE (Notepad is not recommended)
+2. Open the file in Notepad++ or an IDE. Windows Notepad is not recommended.
 3. Choose the inputs and outputs that you want on the node
 
 ```
