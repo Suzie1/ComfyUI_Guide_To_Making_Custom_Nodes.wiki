@@ -119,7 +119,7 @@ from PIL import Image, ImageDraw, ImageFont
 ```
 
 * These will import libraries referenced in the functions
-* Numpy and Torch are needed for the pil2tensor function above
+* Numpy and Torch are needed for the `pil2tensor` function above
 * The three PIL functions are needed for the main function
 
 ### 11. Check the completed node
