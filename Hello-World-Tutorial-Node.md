@@ -56,6 +56,8 @@ class HelloWorld:
 
 5. Add the function
 * Python is fussy about indents. Take care to use precise indentation.
+* The image is created using the PIL.Image function
+* The font is defined using the PIL.ImageFont function
 
 ```
         # Create a new PIL image
