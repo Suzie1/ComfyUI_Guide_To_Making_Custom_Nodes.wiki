@@ -203,7 +203,7 @@ from .nodes.tutorial_nodes import *
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")
 ```
 
-### 5. Check tThe completed `__init__.py` file
+### 5. Check the completed `__init__.py` file
 
 It should look like this:
 
