@@ -2,11 +2,15 @@ In this tutorial, we are going to build the Hello World node below
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/83f91ae1-381d-4d86-aca5-d0790bbc03c1)
 
-### Steps
+## Steps
 
-1. Make a file called `nodes.py` in your nodes subfolder
-2. Open the file in Notepad++ or an IDE. Windows Notepad is not recommended.
-3. Choose the inputs and outputs that you want on the node
+### 1. Make a file called `nodes.py` in your nodes subfolder
+
+### 2. Open the file in Notepad++ or an IDE
+
+* Windows Notepad is not recommended.
+
+### 3. Choose the inputs and outputs that you want on the node
 
 ```
 Inputs:
@@ -16,7 +20,7 @@ Outputs:
 image
 ```
 
-4. Setup the class structure
+### 4. Setup the class structure
 
 ```
 class HelloWorld:
@@ -25,17 +29,24 @@ class HelloWorld:
     def INPUT_TYPES(cls):
 
     RETURN_TYPES = ("IMAGE",)
-    #RETURN_NAMES = ("IMAGE",)
-    FUNCTION = "write_text"
+    RETURN_NAMES = ("IMAGE",)
+    FUNCTION = "draw_text"
     CATEGORY = "Tutorial Nodes"
 
-    def write_text(self, image_width, image_height, text, 
+    def draw_text(self, image_width, image_height, text, 
                    font_size, font_color, background_color):
        
         return (image_out)
 ```
 
-5. Add the import parameters into the class structure
+* RETURN_TYPES defines the output types
+* RETURN_NAMES defines the output labels. In this case the output labels are the same as the output types.
+* FUNCTION is used to specify the main function 
+* CATEGORY specifies where the node will be included in the ComfyUI node menu
+* The first parameter in the main function should always be `self`
+* The return statement is used to specify the object that is passed to the node output
+
+### 5. Add the import parameters into the class structure
 
 * The parameters must match the parameters in the `HelloWorld` class
 * Each INT parameter should include arguments defining the default value and the min and max values
@@ -54,7 +65,7 @@ class HelloWorld:
                 }
 ```
 
-6. Make a draft for the main function using ChatGPT
+### 6. Make a draft for the main function using ChatGPT
 
 Try the following prompt
 
@@ -64,7 +75,7 @@ use the following input parameters
 image_width, image_height, text, font_size, font_color, background_color
 ```
 
-7. Edit the main function to clean-up any issues, or add missing code
+### 7. Edit the main function to clean-up any issues, or add missing code
 
 8. Add the main function into the class structure
 * Python is fussy about indents. Take care to use precise indentation.
@@ -91,14 +102,14 @@ image_width, image_height, text, font_size, font_color, background_color
 
 ```
 
-8. Add a function for converting from a PIL image to a tensor image
+### 8. Add a function for converting from a PIL image to a tensor image
 
 ```
 def pil2tensor(image):
     return torch.from_numpy(np.array(image).astype(np.float32) / 255.0).unsqueeze(0) 
 ```
 
-9. Add the import statement at the top of the file
+### 9. Add the import statement at the top of the file
 
 ```
 import numpy as np
@@ -110,7 +121,7 @@ from PIL import Image, ImageDraw, ImageFont
 * Numpy and Torch are needed for the pil2tensor function above
 * The three PIL functions are needed for the main function
 
-### The completed node
+### 10. Check the completed node
 
 ```
 import numpy as np
@@ -167,9 +178,9 @@ class HelloWorld:
 
 ### Adding the node to the init file
 
-1. Make a file called `nodes.py` in your nodes subfolder
+### 1. Make a file called `nodes.py` in your nodes subfolder
 
-2. Add a class mapping for the `Hello World` node in the `__init__.py` file
+### 2. Add a class mapping for the `Hello World` node in the `__init__.py` file
 
 ```
 NODE_CLASS_MAPPINGS = {
@@ -177,13 +188,13 @@ NODE_CLASS_MAPPINGS = {
     }
 ```
 
-3. Create an import staement in your `__init__.py` file to import all nodes in your `nodes.py` file
+### 3. Create an import statement in your `__init__.py` file to import all nodes in your `nodes.py` file
 
 ```
 from .nodes.tutorial_nodes import *
 ```
 
-4. Add a print statement to print a log message in the ComfyUI log console
+### 4. Add a print statement to print a log message in the ComfyUI log console
 
 ```
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")
@@ -200,4 +211,4 @@ NODE_CLASS_MAPPINGS = {
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")    
 ```
 
-5. You can now start ComfyUI to test the node
+### 5. You can now start ComfyUI to test the node
