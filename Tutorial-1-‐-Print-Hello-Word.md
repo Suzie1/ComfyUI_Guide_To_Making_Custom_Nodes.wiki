@@ -22,3 +22,21 @@ class PrintHelloWorld:
         
         return {}
 ```
+
+Adding the node to the __init__.py file
+1. Add a class mapping for the Hello World node in the __init__.py file
+NODE_CLASS_MAPPINGS = {
+    "Hello World": HelloWorld,
+    }
+2. Check the updated __init__.py file
+It should look like this:
+
+from .nodes.tutorial_nodes import *
+
+NODE_CLASS_MAPPINGS = {
+    "Hello World": HelloWorld,
+    "Print Hello World": PrintHelloWorld,
+    }
+    
+print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")    
+3. You can now start ComfyUI to test the node
