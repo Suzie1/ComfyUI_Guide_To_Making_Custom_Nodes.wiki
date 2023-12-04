@@ -4,7 +4,7 @@ In this tutorial, we are going to build the Hello World node below
 
 ## Steps
 
-### 1. Make a file called `nodes.py` in your nodes subfolder
+### 1. Make a file called `nodes.py` in your `nodes` subfolder
 
 ### 2. Open the file in Notepad++ or an IDE
 
