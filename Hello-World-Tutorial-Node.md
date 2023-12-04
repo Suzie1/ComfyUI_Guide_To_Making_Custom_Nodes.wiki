@@ -124,6 +124,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 ### 11. Check the completed node
 
+It should look like this:
+
 ```
 import numpy as np
 import torch
@@ -200,7 +202,10 @@ from .nodes.tutorial_nodes import *
 ```
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")
 ```
-The completed `__init__.py` file should look like this:
+
+### 5. Check tThe completed `__init__.py` file
+
+It should look like this:
 
 ```
 from .nodes.tutorial_nodes import *
@@ -212,4 +217,4 @@ NODE_CLASS_MAPPINGS = {
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")    
 ```
 
-### 5. You can now start ComfyUI to test the node
+### 6. You can now start ComfyUI to test the node
