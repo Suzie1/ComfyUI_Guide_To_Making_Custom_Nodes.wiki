@@ -77,7 +77,8 @@ image_width, image_height, text, font_size, font_color, background_color
 
 ### 7. Edit the main function to clean-up any issues, or add missing code
 
-8. Add the main function into the class structure
+### 8. Add the main function into the class structure
+
 * Python is fussy about indents. Take care to use precise indentation.
 * The image is created using the PIL.Image function
 * The font is defined using the PIL.ImageFont function
@@ -102,14 +103,14 @@ image_width, image_height, text, font_size, font_color, background_color
 
 ```
 
-### 8. Add a function for converting from a PIL image to a tensor image
+### 9. Add a function for converting from a PIL image to a tensor image
 
 ```
 def pil2tensor(image):
     return torch.from_numpy(np.array(image).astype(np.float32) / 255.0).unsqueeze(0) 
 ```
 
-### 9. Add the import statement at the top of the file
+### 10. Add the import statement at the top of the file
 
 ```
 import numpy as np
@@ -121,7 +122,7 @@ from PIL import Image, ImageDraw, ImageFont
 * Numpy and Torch are needed for the pil2tensor function above
 * The three PIL functions are needed for the main function
 
-### 10. Check the completed node
+### 11. Check the completed node
 
 ```
 import numpy as np
