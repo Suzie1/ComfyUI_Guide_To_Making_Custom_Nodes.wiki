@@ -16,7 +16,7 @@ Outputs:
 image
 ```
 
-3. Setup the class structure
+4. Setup the class structure
 
 ```
 class HelloWorld:
@@ -35,7 +35,7 @@ class HelloWorld:
         return (image_out)
 ```
 
-4. Add the import parameters
+5. Add the import parameters into the class structure
 
 * The parameters must match the parameters in the `HelloWorld` class
 * Each INT parameter should include arguments defining the default value and the min and max values
@@ -54,7 +54,19 @@ class HelloWorld:
                 }
 ```
 
-5. Add the function
+6. Make a draft for the function using ChatGPT
+
+Try the following prompt
+
+```
+write a python function to draw centered text on a colored background using the PIL library
+use the following input parameters
+image_width, image_height, text, font_size, font_color, background_color
+```
+
+7. Edit the function to clean-up any issues, or add missing code
+
+8. Add the function into the class structure
 * Python is fussy about indents. Take care to use precise indentation.
 * The image is created using the PIL.Image function
 * The font is defined using the PIL.ImageFont function
