@@ -133,3 +133,36 @@ class HelloWorld:
         
         return (image_out)
 ```
+
+6. Add a class mapping for the `Hello World` node in the `__init__.py` file
+
+```
+NODE_CLASS_MAPPINGS = {
+    "Hello World": HelloWorld,
+    }
+```
+
+7. Create an import staement in your `__init__.py` file to import all nodes in your `nodes.py` file
+
+```
+from .nodes.tutorial_nodes import *
+```
+
+8. Add a print statement to print a log message in the ComfyUI log console
+
+```
+print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")
+```
+The completed `__init__.py` file should look like this:
+
+```
+from .nodes.tutorial_nodes import *
+
+NODE_CLASS_MAPPINGS = {
+    "Hello World": HelloWorld,
+    }
+    
+print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")    
+```
+
+This will import all nodes from `nodes.py` in the `nodes` subfolder
