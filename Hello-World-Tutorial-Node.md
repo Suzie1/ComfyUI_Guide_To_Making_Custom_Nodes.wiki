@@ -177,7 +177,7 @@ class HelloWorld:
         return (image_out)
 ```
 
-### Adding the node to the init file
+## Adding the node to the init file
 
 ### 1. Make a file called `nodes.py` in your nodes subfolder
 
