@@ -179,11 +179,9 @@ class HelloWorld:
         return (image_out)
 ```
 
-## Adding the node to the init file
+## Adding the node to the `__init__.py` file
 
-### 1. Make a file called `nodes.py` in your nodes subfolder
-
-### 2. Add a class mapping for the `Hello World` node in the `__init__.py` file
+### 1. Add a class mapping for the `Hello World` node in the `__init__.py` file
 
 ```
 NODE_CLASS_MAPPINGS = {
@@ -191,19 +189,7 @@ NODE_CLASS_MAPPINGS = {
     }
 ```
 
-### 3. Create an import statement in your `__init__.py` file to import all nodes in your `nodes.py` file
-
-```
-from .nodes.tutorial_nodes import *
-```
-
-### 4. Add a print statement to print a log message in the ComfyUI log console
-
-```
-print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")
-```
-
-### 5. Check the completed `__init__.py` file
+### 2. Check the updated `__init__.py` file
 
 It should look like this:
 
@@ -217,4 +203,4 @@ NODE_CLASS_MAPPINGS = {
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")    
 ```
 
-### 6. You can now start ComfyUI to test the node
+### 3. You can now start ComfyUI to test the node
