@@ -1,3 +1,61 @@
+In this tutorial, we are going to build the Hello World node below
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/83f91ae1-381d-4d86-aca5-d0790bbc03c1)
+
+### Steps
+
+1. Make a file called `node.py`
+2. Open the file in Notepad++ or an IDE (Notepad is not recommended)
+3. Choose the inputs and outputs that you want on the node
+
+```
+Inputs:
+image_width, image_height, text, font_size, font_color, background_color
+
+Outputs:
+image
+```
+
+3. Setup the class structure
+
+```
+class HelloWorld:
+
+    @classmethod
+    def INPUT_TYPES(cls):
+
+    RETURN_TYPES = ("IMAGE",)
+    #RETURN_NAMES = ("IMAGE",)
+    FUNCTION = "write_text"
+    CATEGORY = "Tutorial Nodes"
+
+    def write_text(self, image_width, image_height, text, 
+                   font_size, font_color, background_color):
+       
+        return (image_out)
+```
+
+3. Add the import parameters
+
+* The parameters must match the parameters in the `HelloWorld` class
+* Each INT parameter should include arguments defining the default value and the min and max values
+* The STRING parameter should include multiline = true or false. If true the text input will display as an input box. If false the text input will display as a widget.
+* The two color inputs are of type COMBO. The input is defined using an array ["white", "black", ...]
+
+```
+       return {"required": {
+                    "image_width": ("INT", {"default": 512, "min": 64, "max": 2048}),
+                    "image_height": ("INT", {"default": 512, "min": 64, "max": 2048}),        
+                    "text": ("STRING", {"multiline": True, "default": "Hello World"}),
+                    "font_size": ("INT", {"default": 50, "min": 1, "max": 1024}),
+                    "font_color": (["white", "black", "red", "green", "blue", "yellow"],),
+                    "background_color": (["white", "black", "red", "green", "blue", "yellow"],),
+                    }
+                }
+```
+
+### The completed node
+
 ```
 import numpy as np
 import torch
