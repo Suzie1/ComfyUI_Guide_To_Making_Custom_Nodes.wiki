@@ -195,6 +195,8 @@ It should look like this:
 from .nodes.tutorial_nodes import *
 
 NODE_CLASS_MAPPINGS = {
+    "Print Hello World": PrintHelloWorld,
+    "Concatenate Hello World": ConcatenateHelloWorld,
     "Hello World": HelloWorld,
     }
     
