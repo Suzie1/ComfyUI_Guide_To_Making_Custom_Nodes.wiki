@@ -39,19 +39,19 @@ class HelloWorld:
         return (image_out)
 ```
 
-* RETURN_TYPES defines the output types
-* RETURN_NAMES defines the output labels. In this case the output labels are the same as the output types.
-* FUNCTION is used to specify the main function 
-* CATEGORY specifies where the node will be included in the ComfyUI node menu
+* `RETURN_TYPES` defines the output types
+* `RETURN_NAMES` defines the output labels. In this case the output labels are the same as the output types.
+* `FUNCTION` is used to specify the main function 
+* `CATEGORY` specifies where the node will be included in the ComfyUI node menu
 * The first parameter in the main function should always be `self`
 * The return statement is used to specify the object that is passed to the node output
 
 ### 5. Add the import parameters into the class structure
 
 * The parameters must match the parameters in the `HelloWorld` class
-* Each INT parameter should include arguments defining the default value and the min and max values
-* The STRING parameter should include multiline = true or false. If true the text input will display as an input box. If false the text input will display as a widget.
-* The two color inputs are of type COMBO. The input is defined using an array ["white", "black", ...]
+* Each `INT` parameter should include arguments defining the default value and the min and max values
+* The `STRING` parameter should include multiline = true or false. If true the text input will display as an input box. If false the text input will display as a widget.
+* The two color inputs are of type COMBO. The input is defined using an array `["white", "black", ...]`
 
 ```
        return {"required": {
