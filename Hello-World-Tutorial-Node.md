@@ -4,7 +4,7 @@ In this tutorial, we are going to build the Hello World node below
 
 ### Steps
 
-1. Make a file called `node.py`
+1. Make a file called `nodes.py` in your nodes subfolder
 2. Open the file in Notepad++ or an IDE. Windows Notepad is not recommended.
 3. Choose the inputs and outputs that you want on the node
 
@@ -134,7 +134,11 @@ class HelloWorld:
         return (image_out)
 ```
 
-6. Add a class mapping for the `Hello World` node in the `__init__.py` file
+### Adding the node to the init file
+
+1. Make a file called `nodes.py` in your nodes subfolder
+
+2. Add a class mapping for the `Hello World` node in the `__init__.py` file
 
 ```
 NODE_CLASS_MAPPINGS = {
@@ -142,13 +146,13 @@ NODE_CLASS_MAPPINGS = {
     }
 ```
 
-7. Create an import staement in your `__init__.py` file to import all nodes in your `nodes.py` file
+3. Create an import staement in your `__init__.py` file to import all nodes in your `nodes.py` file
 
 ```
 from .nodes.tutorial_nodes import *
 ```
 
-8. Add a print statement to print a log message in the ComfyUI log console
+4. Add a print statement to print a log message in the ComfyUI log console
 
 ```
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")
@@ -165,4 +169,4 @@ NODE_CLASS_MAPPINGS = {
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")    
 ```
 
-You can now start ComfyUI to test the node
+5. You can now start ComfyUI to test the node
