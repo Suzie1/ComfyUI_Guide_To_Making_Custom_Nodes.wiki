@@ -1,7 +1,7 @@
 
 [Tutorial 1 ‐ Init File](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Tutorial-1-%E2%80%90-Init-File)
 
-[Tutorial 2 ‐ Print Hello World](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Tutorial-2-%E2%80%90-Print-Hello-Word)
+[Tutorial 2 ‐ Print Hello World](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Tutorial-2-%E2%80%90-Print-Hello-World)
 
 [Tutorial 3 ‐ Concatemate Hello World](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Tutorial-3-%E2%80%90-Concatemate-Hello-World)
 
