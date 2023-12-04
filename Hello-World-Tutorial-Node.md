@@ -91,6 +91,23 @@ image_width, image_height, text, font_size, font_color, background_color
 
 ```
 
+8. Add a function for converting from a PIL image to a tensor image
+
+```
+def pil2tensor(image):
+    return torch.from_numpy(np.array(image).astype(np.float32) / 255.0).unsqueeze(0) 
+```
+
+9. Add the import statement at the top of the file
+
+```
+import numpy as np
+import torch
+from PIL import Image, ImageDraw, ImageFont
+```
+
+* Numpy and Torch are needed for the pil2tensor function above
+
 ### The completed node
 
 ```
