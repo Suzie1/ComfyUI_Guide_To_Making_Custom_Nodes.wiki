@@ -184,9 +184,7 @@ class HelloWorld:
 ### 1. Add a class mapping for the `Hello World` node in the `__init__.py` file
 
 ```
-NODE_CLASS_MAPPINGS = {
     "Hello World": HelloWorld,
-    }
 ```
 
 ### 2. Check the updated `__init__.py` file
