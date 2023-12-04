@@ -6,6 +6,7 @@
 * [Node Overview](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Node-Overview)
 > * [Output Nodes](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Output-Nodes)
 > * [Stacker Nodes](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Stacker-Nodes)
+* [Hello World Tutorial Node](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Hello-World-Tutorial-Node)
 * [init File](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/init-file)
 * [Folder Structure](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Folder-Structure)
 * [js extensions](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/js-extensions)
