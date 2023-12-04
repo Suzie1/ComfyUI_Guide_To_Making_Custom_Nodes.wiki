@@ -54,7 +54,7 @@ class HelloWorld:
                 }
 ```
 
-6. Make a draft for the function using ChatGPT
+6. Make a draft for the main function using ChatGPT
 
 Try the following prompt
 
@@ -64,9 +64,9 @@ use the following input parameters
 image_width, image_height, text, font_size, font_color, background_color
 ```
 
-7. Edit the function to clean-up any issues, or add missing code
+7. Edit the main function to clean-up any issues, or add missing code
 
-8. Add the function into the class structure
+8. Add the main function into the class structure
 * Python is fussy about indents. Take care to use precise indentation.
 * The image is created using the PIL.Image function
 * The font is defined using the PIL.ImageFont function
