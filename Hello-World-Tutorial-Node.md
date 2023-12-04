@@ -106,7 +106,9 @@ import torch
 from PIL import Image, ImageDraw, ImageFont
 ```
 
+* These will import libraries referenced in the functions
 * Numpy and Torch are needed for the pil2tensor function above
+* The three PIL functions are needed for the main function
 
 ### The completed node
 
