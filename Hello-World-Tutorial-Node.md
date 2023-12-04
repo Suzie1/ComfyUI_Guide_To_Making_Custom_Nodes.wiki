@@ -165,4 +165,4 @@ NODE_CLASS_MAPPINGS = {
 print("\033[34mComfyUI Tutorial Nodes: \033[92mLoaded\033[0m")    
 ```
 
-This will import all nodes from `nodes.py` in the `nodes` subfolder
+You can now start ComfyUI to test the node
