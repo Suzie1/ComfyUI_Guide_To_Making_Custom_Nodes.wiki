@@ -44,7 +44,7 @@ class HelloWorld:
 * `FUNCTION` is used to specify the main function 
 * `CATEGORY` specifies where the node will be included in the ComfyUI node menu
 * The first parameter in the main function should always be `self`
-* The return statement is used to specify the object that is passed to the node output
+* The return statement is used to specify the objects that are passed to the node outputs
 
 ### 5. Add the import parameters into the class structure
 
