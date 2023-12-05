@@ -4,7 +4,7 @@ Prototyping
 ***
 ## GPT
 
-GPT is amazing for helping write functions.
+GPT is amazing tool for helping write functions.
 
 Here is an example prompt used in Tutorial #4:
 
