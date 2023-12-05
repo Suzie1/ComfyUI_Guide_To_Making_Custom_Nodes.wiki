@@ -38,14 +38,4 @@ def draw_centered_text(image_width, image_height, text, font_size, font_color, b
     # Save or display the image
     image.save("centered_text_image.png")
     image.show()
-
-# Example usage:
-image_width = 500
-image_height = 300
-text = "Centered Text"
-font_size = 30
-font_color = "white"
-background_color = "blue"
-
-draw_centered_text(image_width, image_height, text, font_size, font_color, background_color)
 ```
