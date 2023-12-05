@@ -12,6 +12,7 @@ This guide is intended for people getting started with making custom nodes in [C
 * [Node Overview](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Node-Overview)
 * [init File](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/init-file)
 * [Folder Structure](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Folder-Structure)
+* [Tutorials](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Tutorials)
 * [js extensions](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/js-extensions)
 * [Adding Emojis 🎨](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Adding-Emojis-%F0%9F%8E%A8)
 * [README file](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/README-file)
