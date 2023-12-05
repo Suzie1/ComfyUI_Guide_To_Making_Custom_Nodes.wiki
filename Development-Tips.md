@@ -2,7 +2,7 @@ Here a few tips to help accelerate your node development
 
 ***
 
-## GPT
+## ChatGPT
 
 GPT is amazing tool for helping write functions.
 
