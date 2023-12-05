@@ -70,10 +70,9 @@ class HelloWorldProtoType:
     def draw_overlay_text(self, image_width, image_height, text, 
                    font_size, font_color, background_color):
 
-        image_out = ()
-        
         return (image_out)
 ```
 
 * The protype node will display in UI and can be connected to other nodes, but will not be fully functional
 * It can be used for making mockups of nodes for discussion with collaborators before committing to a final design
+* In this example it will be possible to connect the prototype node to a `Preview Image` node, but an error will be produced in the workflow is run
