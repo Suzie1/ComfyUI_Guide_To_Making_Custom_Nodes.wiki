@@ -82,7 +82,7 @@ class PrintHelloWorld:
         return {}
 ```
 
-## Adding the node to the __init__.py file
+## Add the node to the __init__.py file
 
 ### 1. Add a class mapping for the Hello World node in the __init__.py file
 
