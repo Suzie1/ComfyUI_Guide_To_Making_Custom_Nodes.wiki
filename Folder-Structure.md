@@ -11,6 +11,8 @@ This folder may contain multiple node files. In a small node pack a dingle file 
 
 This folder can also contain files for functions that are shared by multiple nodes.
 
+A nodes folder is optional, but is recommended if you plan to have multiple node files.
+
 ***
 ### workflows folder
 
