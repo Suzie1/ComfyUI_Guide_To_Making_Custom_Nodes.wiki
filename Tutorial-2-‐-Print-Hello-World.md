@@ -35,9 +35,9 @@ class PrintHelloWorld:
 * The first parameter in the main function should always be `self`
 * The return statement is used to specify the objects that are passed to the node outputs. In this case there are none.
 
-### 5. Add the import parameters into the class structure
+### 5. Add the input parameters into the class structure
 
-* The parameters must match the parameters in the `PrintHelloWorld` class
+* The input parameters must match the parameters in the `print_text` function
 
 ```
        return {"required": {
