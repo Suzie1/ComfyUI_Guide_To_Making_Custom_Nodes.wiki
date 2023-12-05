@@ -30,10 +30,10 @@ class HelloWorld:
 
     RETURN_TYPES = ("IMAGE",)
     RETURN_NAMES = ("IMAGE",)
-    FUNCTION = "draw_text"
+    FUNCTION = "draw_overlay_text"
     CATEGORY = "Tutorial Nodes"
 
-    def draw_text(self, image_width, image_height, text, 
+    def draw_overlay_text(self, image_width, image_height, text, 
                    font_size, font_color, background_color):
        
         return (image_out)
@@ -48,7 +48,7 @@ class HelloWorld:
 
 ### 5. Add the import parameters into the class structure
 
-* The parameters must match the parameters in the `HelloWorld` class
+* The parameters must match the parameters in the `draw_overlay_text` function
 * Each `INT` parameter should include arguments defining the default value and the min and max values
 * The `STRING` parameter should include multiline = true or false. If true the text input will display as an input box. If false the text input will display as a widget.
 * The two color inputs are of type COMBO. The input is defined using an array `["white", "black", ...]`
@@ -153,10 +153,10 @@ class HelloWorld:
 
     RETURN_TYPES = ("IMAGE",)
     #RETURN_NAMES = ("IMAGE",)
-    FUNCTION = "write_text"
+    FUNCTION = "draw_overlay_text"
     CATEGORY = "Tutorial Nodes"
 
-    def write_text(self, image_width, image_height, text, 
+    def draw_overlay_text(self, image_width, image_height, text, 
                    font_size, font_color, background_color):
 
         # Create a new PIL image
