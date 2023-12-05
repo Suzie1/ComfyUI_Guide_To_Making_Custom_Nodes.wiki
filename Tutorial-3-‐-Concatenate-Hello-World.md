@@ -30,6 +30,10 @@ class HelloWorld:
 * The first parameter in the main function should always be self
 * The return statement is used to specify the objects that are passed to the node outputs
 
+### 11. Check the completed node
+
+It should look like this:
+
 ```
 class ConcatenateHelloWorld:     
 
