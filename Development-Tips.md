@@ -76,3 +76,7 @@ class HelloWorldProtoType:
 * The protype node will display in UI and can be connected to other nodes, but will not be fully functional
 * It can be used for making mockups of nodes for discussion with collaborators before committing to a final design
 * In this example it will be possible to connect the prototype node to a `Preview Image` node, but an error will be produced in the workflow is run
+
+```
+name 'image_out' is not defined
+```
