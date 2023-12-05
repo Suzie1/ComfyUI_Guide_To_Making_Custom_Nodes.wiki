@@ -35,6 +35,32 @@ class HelloWorld:
 * The first parameter in the main function should always be `self`
 * The return statement is used to specify the objects that are passed to the node outputs. In this case there are none.
 
+### 5. Add the import parameters into the class structure
+
+* The parameters must match the parameters in the `HelloWorld` class
+* Each `INT` parameter should include arguments defining the default value and the min and max values
+* The `STRING` parameter should include multiline = true or false. If true the text input will display as an input box. If false the text input will display as a widget.
+* The two color inputs are of type COMBO. The input is defined using an array `["white", "black", ...]`
+
+```
+       return {"required": {
+                    "text": ("STRING", {"multiline": False, "default": "Hello World"}),
+                    }
+                }
+```
+
+### 6. Add the main function into the class structure
+
+* In this case the function consists of a formatted print statement.
+* Python is fussy about indents. Take care to use precise indentation.
+
+```
+        print(f"Tutorial Text : {text}")
+```
+
+### 7. Check the completed node
+
+It should look like this:
 
 ```
 class PrintHelloWorld:     
