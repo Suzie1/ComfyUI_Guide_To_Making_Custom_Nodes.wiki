@@ -4,7 +4,7 @@ In this tutorial, we are going to build the Concatenate Hello World node below
 
 ### 1. Open the `nodes.py` file in Notepad++ or an IDE
 
-Windows Notepad is not recommended.
+* Windows Notepad is not recommended.
 
 ### 2. Setup the class structure
 
@@ -30,9 +30,9 @@ class ConcatenateHelloWorld:
 * The first parameter in the main function should always be self
 * The return statement is used to specify the objects that are passed to the node outputs
 
-### 5. Add the import parameters into the class structure
+### 5. Add the input parameters into the class structure
 
-* The parameters must match the parameters in the `HelloWorld` class
+* The input parameters must match the parameters in the `concatenate_text` function
 
 ```
        return {"required": {
