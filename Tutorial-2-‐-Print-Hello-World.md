@@ -98,7 +98,6 @@ It should look like this:
 from .nodes.tutorial_nodes import *
 
 NODE_CLASS_MAPPINGS = {
-    "Hello World": HelloWorld,
     "Print Hello World": PrintHelloWorld,
     }
     
