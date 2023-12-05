@@ -2,6 +2,8 @@ In this tutorial, we are going to build the Concatenate Hello World node below
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/7ccd39f4-042f-473d-a947-3f92b94fcb11)
 
+The node concatenates two text strings and outputs these as a combined string.
+
 ### 1. Open the `nodes.py` file in Notepad++ or an IDE
 
 * Windows Notepad is not recommended.
