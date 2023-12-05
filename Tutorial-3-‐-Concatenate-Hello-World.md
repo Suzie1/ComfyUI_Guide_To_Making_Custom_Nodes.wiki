@@ -79,14 +79,14 @@ class ConcatenateHelloWorld:
 ```
 
 
-## Add the node to the '__init__.py' file
+## Add the node to the `__init__.py` file
 
 ### 1. Add a class mapping for the Hello World node in the `__init__.py` file
 
 ```
     "Concatenate Hello World": ConcatenateHelloWorld,
 ```
-### 2. Check the updated __init__.py file
+### 2. Check the updated `__init__.py` file
 It should look like this:
 
 ```
