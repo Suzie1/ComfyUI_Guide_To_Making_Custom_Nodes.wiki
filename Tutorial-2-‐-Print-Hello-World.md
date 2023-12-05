@@ -13,7 +13,7 @@ Windows Notepad is not recommended.
 ### 3. Setup the class structure
 
 ```
-class HelloWorld:
+class PrintHelloWorld:
 
     @classmethod
     def INPUT_TYPES(cls):
@@ -37,7 +37,7 @@ class HelloWorld:
 
 ### 5. Add the import parameters into the class structure
 
-* The parameters must match the parameters in the `HelloWorld` class
+* The parameters must match the parameters in the `PrintHelloWorld` class
 
 ```
        return {"required": {
