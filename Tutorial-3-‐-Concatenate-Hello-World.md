@@ -9,7 +9,7 @@ Windows Notepad is not recommended.
 ### 2. Setup the class structure
 
 ```
-class HelloWorld:
+class ConcatenateHelloWorld:
 
     @classmethod
     def INPUT_TYPES(cls):
@@ -30,6 +30,27 @@ class HelloWorld:
 * The first parameter in the main function should always be self
 * The return statement is used to specify the objects that are passed to the node outputs
 
+### 5. Add the import parameters into the class structure
+
+* The parameters must match the parameters in the `HelloWorld` class
+
+```
+       return {"required": {
+                    "text1": ("STRING", {"multiline": False, "default": "Hello"}),
+                    "text2": ("STRING", {"multiline": False, "default": "World"}),
+                    }
+                }
+```
+
+### 8. Add the main function into the class structure
+
+* In this case the function consists of a text formula.
+* Python is fussy about indents. Take care to use precise indentation.
+
+
+```
+        text_out = text1 + " " + text2
+```
 ### 11. Check the completed node
 
 It should look like this:
