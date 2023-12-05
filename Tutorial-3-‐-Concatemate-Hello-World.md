@@ -8,7 +8,7 @@ Windows Notepad is not recommended.
 
 ### 2. Setup the class structure
 
-'''
+```
 class HelloWorld:
 
     @classmethod
@@ -22,13 +22,13 @@ class HelloWorld:
        
         return {}
 
-'''
+```
 
-RETURN_TYPES defines the output types
-FUNCTION is used to specify the main function
-CATEGORY specifies where the node will be included in the ComfyUI node menu
-The first parameter in the main function should always be self
-The return statement is used to specify the objects that are passed to the node outputs
+* RETURN_TYPES defines the output types
+* FUNCTION is used to specify the main function
+* CATEGORY specifies where the node will be included in the ComfyUI node menu
+* The first parameter in the main function should always be self
+* The return statement is used to specify the objects that are passed to the node outputs
 
 ```
 class ConcatenateHelloWorld:     
