@@ -2,6 +2,40 @@ In this tutorial, we are going to build the Print Hello World node below
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/31d00bd0-1496-48e2-be2d-e1b7135b178d)
 
+## Steps
+
+### 1. Make a file called nodes.py in your nodes subfolder
+
+### 2. Open the file in Notepad++ or an IDE
+
+Windows Notepad is not recommended.
+
+### 3. Setup the class structure
+
+```
+class HelloWorld:
+
+    @classmethod
+    def INPUT_TYPES(cls):
+
+    RETURN_TYPES = ()
+    FUNCTION = "print_text"
+    OUTPUT_NODE = True
+    CATEGORY = "Tutorial Nodes"
+
+    def print_text(self, text):
+       
+        return {}
+```
+
+* `RETURN_TYPES` defines the output types. In this there is an output to the console, but a output type is not required for this.
+* `FUNCTION` is used to specify the main function 
+* `OUTPUT_NODE` indicates this is the node that produces the ouput. A workflow must contain at least one output node to run. Usually this would be `Save Image` or `Preview Image`, but in this case there is no image output.
+* `CATEGORY` specifies where the node will be included in the ComfyUI node menu
+* The first parameter in the main function should always be `self`
+* The return statement is used to specify the objects that are passed to the node outputs. In this case there are none.
+
+
 ```
 class PrintHelloWorld:     
 
