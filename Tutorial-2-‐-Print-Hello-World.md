@@ -38,9 +38,6 @@ class HelloWorld:
 ### 5. Add the import parameters into the class structure
 
 * The parameters must match the parameters in the `HelloWorld` class
-* Each `INT` parameter should include arguments defining the default value and the min and max values
-* The `STRING` parameter should include multiline = true or false. If true the text input will display as an input box. If false the text input will display as a widget.
-* The two color inputs are of type COMBO. The input is defined using an array `["white", "black", ...]`
 
 ```
        return {"required": {
