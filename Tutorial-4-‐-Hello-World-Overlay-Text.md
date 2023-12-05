@@ -4,13 +4,11 @@ In this tutorial, we are going to build the Hello World node below
 
 ## Steps
 
-### 1. Make a file called `nodes.py` in your `nodes` subfolder
-
-### 2. Open the file in Notepad++ or an IDE
+### 1. Open the `nodes.py` file in Notepad++ or an IDE
 
 * Windows Notepad is not recommended.
 
-### 3. Choose the inputs and outputs that you want on the node
+### 2. Choose the inputs and outputs that you want on the node
 
 ```
 Inputs:
@@ -20,7 +18,7 @@ Outputs:
 image
 ```
 
-### 4. Setup the class structure
+### 3. Setup the class structure
 
 ```
 class HelloWorld:
@@ -46,7 +44,7 @@ class HelloWorld:
 * The first parameter in the main function should always be `self`
 * The return statement is used to specify the objects that are passed to the node outputs
 
-### 5. Add the import parameters into the class structure
+### 4. Add the import parameters into the class structure
 
 * The parameters must match the parameters in the `draw_overlay_text` function
 * Each `INT` parameter should include arguments defining the default value and the min and max values
@@ -65,7 +63,7 @@ class HelloWorld:
                 }
 ```
 
-### 6. Make a draft for the main function using ChatGPT
+### 5. Make a draft for the main function using ChatGPT
 
 Try the following prompt
 
@@ -75,9 +73,9 @@ use the following input parameters
 image_width, image_height, text, font_size, font_color, background_color
 ```
 
-### 7. Edit the main function to clean-up any issues, or add missing code
+### 6. Edit the main function to clean-up any issues, or add missing code
 
-### 8. Add the main function into the class structure
+### 7. Add the main function into the class structure
 
 * Python is fussy about indents. Take care to use precise indentation.
 * The image is created using the PIL.Image function
@@ -103,14 +101,14 @@ image_width, image_height, text, font_size, font_color, background_color
 
 ```
 
-### 9. Add a function for converting from a PIL image to a tensor image
+### 8. Add a function for converting from a PIL image to a tensor image
 
 ```
 def pil2tensor(image):
     return torch.from_numpy(np.array(image).astype(np.float32) / 255.0).unsqueeze(0) 
 ```
 
-### 10. Add the import statement at the top of the file
+### 9. Add the import statement at the top of the file
 
 ```
 import numpy as np
@@ -122,7 +120,7 @@ from PIL import Image, ImageDraw, ImageFont
 * Numpy and Torch are needed for the `pil2tensor` function above
 * The three PIL functions are needed for the main function
 
-### 11. Check the completed node
+### 10. Check the completed node
 
 It should look like this:
 
