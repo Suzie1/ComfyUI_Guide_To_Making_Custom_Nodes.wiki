@@ -86,3 +86,6 @@ class HelloWorldOverlayText:
         
         return (image_out)
 ```
+
+* The protype node will display in UI and can be connected to other nodes, but will not be fully functional
+* It can be used for making mockups of nodes for discussion with collaborators before committing to a final design
