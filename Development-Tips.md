@@ -48,13 +48,6 @@ def draw_centered_text(image_width, image_height, text, font_size, font_color, b
 For example a prototype for the node in Tutorial #4 would look like this:
 
 ```
-import numpy as np
-import torch
-from PIL import Image, ImageDraw, ImageFont
-
-def pil2tensor(image):
-    return torch.from_numpy(np.array(image).astype(np.float32) / 255.0).unsqueeze(0) 
-
 class HelloWorldProtoType:
 
     @classmethod
