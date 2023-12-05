@@ -54,10 +54,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 def pil2tensor(image):
     return torch.from_numpy(np.array(image).astype(np.float32) / 255.0).unsqueeze(0) 
- 
-# based on https://stackoverflow.com/questions/1970807/center-middle-align-text-with-pil
 
-class HelloWorldOverlayText:
+class HelloWorldProtoType:
 
     @classmethod
     def INPUT_TYPES(cls):
@@ -73,16 +71,13 @@ class HelloWorldOverlayText:
                 }
 
     RETURN_TYPES = ("IMAGE",)
-    #RETURN_NAMES = ("IMAGE",)
     FUNCTION = "draw_overlay_text"
     CATEGORY = "Tutorial Nodes"
 
     def draw_overlay_text(self, image_width, image_height, text, 
                    font_size, font_color, background_color):
 
-        # Create a new PIL image
-        new_img = Image.new("RGBA", (image_width, image_height), background_color) 
-        image_out = pil2tensor(new_img),
+        image_out = ()
         
         return (image_out)
 ```
