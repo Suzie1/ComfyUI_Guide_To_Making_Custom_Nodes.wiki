@@ -2,6 +2,8 @@ In this tutorial, we are going to build the Hello World node below
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/83f91ae1-381d-4d86-aca5-d0790bbc03c1)
 
+The node overlays text onto a color background and outputs an image.
+
 ## Steps
 
 ### 1. Open the `nodes.py` file in Notepad++ or an IDE
