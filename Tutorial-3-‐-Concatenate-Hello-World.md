@@ -92,7 +92,7 @@ class ConcatenateHelloWorld:
 It should look like this:
 
 ```
-from .nodes.tutorial_nodes import *
+from .nodes.nodes import *
 
 NODE_CLASS_MAPPINGS = {
     "Print Hello World": PrintHelloWorld,
