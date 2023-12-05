@@ -97,7 +97,7 @@ image_width, image_height, text, font_size, font_color, background_color
         draw.text((image_center_x, image_center_y), text, fill=font_color, font=font, anchor="mm")
         
         # Convert the PIL image to a torch tensor
-        image_out = pil2tensor(new_img),
+        image_out = pil2tensor(new_img)
 
 ```
 
@@ -172,9 +172,9 @@ class HelloWorldOverlayText:
         draw.text((image_center_x, image_center_y), text, fill=font_color, font=font, anchor="mm")
         
         # Convert the PIL image to a torch tensor
-        image_out = pil2tensor(new_img),
+        image_out = pil2tensor(new_img)
         
-        return (image_out)
+        return (image_out,)
 ```
 
 ## Add the node to the `__init__.py` file
