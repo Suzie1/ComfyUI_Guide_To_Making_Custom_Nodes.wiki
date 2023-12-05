@@ -21,7 +21,7 @@ image
 ### 3. Setup the class structure
 
 ```
-class HelloWorld:
+class HelloWorldOverlayText:
 
     @classmethod
     def INPUT_TYPES(cls):
@@ -134,7 +134,7 @@ def pil2tensor(image):
  
 # based on https://stackoverflow.com/questions/1970807/center-middle-align-text-with-pil
 
-class HelloWorld:
+class HelloWorldOverlayText:
 
     @classmethod
     def INPUT_TYPES(cls):
