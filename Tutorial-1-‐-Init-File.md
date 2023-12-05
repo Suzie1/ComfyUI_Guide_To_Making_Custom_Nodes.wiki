@@ -1,12 +1,12 @@
 ## Steps
 
-1. Make a file called nodes.py in your nodes subfolder
+### 1. Make a file called nodes.py in your nodes subfolder
 
-2. Open the file in Notepad++ or an IDE
+### 2. Open the file in Notepad++ or an IDE
 
 Windows Notepad is not recommended.
 
-### 4. Setup the class structure
+### 3. Setup the class structure
 
 ```
 class HelloWorld:
