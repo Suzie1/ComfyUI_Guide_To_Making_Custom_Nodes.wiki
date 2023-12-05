@@ -80,3 +80,5 @@ class HelloWorldProtoType:
 ```
 name 'image_out' is not defined
 ```
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/e253f9d4-ce97-4f64-90e5-a25bd4b54fbe)
