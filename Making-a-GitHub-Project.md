@@ -1,4 +1,4 @@
-Once you have completed testing your nodes then you can make them public via a GitHub project.
+[see below](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Making-a-GitHub-Project/_edit#readmemd-file)Once you have completed testing your nodes then you can make them public via a GitHub project.
 
 First you need to chose a name for your project. This will be the same as the folder name containing your custom nodes and will also be the name displayed in ComfyUi Manager.
 
@@ -12,9 +12,27 @@ MyNodePack
 Including 'ComfyUI' in the project name may increase the chances of people finding you nodes.
 
 When you create the project you first need to set the project to private while you are assembling the content for the pack.
-You will also be given the option of creating a README file (see below).
+You will also be given the option of creating a README file ([see below](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Making-a-GitHub-Project/_edit#readmemd-file)).
 
+Add a quick title and introduction for your project. You edit the file later, or replace it entirely using your own README file.
 
+Now you can drag in your `__init__.py` file and the folder containing your custom nodes.
+
+You will need to commit each of the new files. It is good practice to write a description of the change each time you do a commit.
+
+Once the files have all been added you should be ready to test the node pack. First disable your node pack in custom nodes by adding .disabled after the folder name.
+
+Then download the zip file from github, copy it to the custom_nodes folder and unzip it.
+
+Next, start ComfyUI to check that the nodes load okay, then run your test workflow to confirm is works as expected.
+
+If all is good then you will be ready to make your project public. Before doing this, check that the README file contains sufficent information to describe the nodes.
+
+You will also need to add a short project description. This will get picked up by ComfyUI Manager.
+
+You should now be ready to make your nodes public.
+
+Once you move the project to public you can add Wiki pages (see below).
 
 ***
 ### README.md File
