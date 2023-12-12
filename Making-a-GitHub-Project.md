@@ -6,10 +6,10 @@ First you need to chose a name for your project. This will be the same as the fo
 
 Names shouldn't include spaces but you can use underscores or hyphens. Example name include:
 
-ComfyUI-MyNodePack
-ComfyUI_My_Node_Pack
-mynodepack-comfyui
-MyNodePack
+* ComfyUI-MyNodePack
+* ComfyUI_My_Node_Pack
+* mynodepack-comfyui
+* MyNodePack
 
 Including 'ComfyUI' in the project name may increase the chances of people finding you nodes.
 
