@@ -1,4 +1,6 @@
-[see below](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Making-a-GitHub-Project/_edit#readmemd-file)Once you have completed testing your nodes then you can make them public via a GitHub project.
+[see below](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Making-a-GitHub-Project/_edit#readmemd-file)
+
+Once you have completed testing your nodes then you can make them public via a GitHub project.
 
 First you need to chose a name for your project. This will be the same as the folder name containing your custom nodes and will also be the name displayed in ComfyUi Manager.
 
