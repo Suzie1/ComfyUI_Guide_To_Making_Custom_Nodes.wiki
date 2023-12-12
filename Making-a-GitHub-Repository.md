@@ -32,6 +32,12 @@ You can now drag in your `__init__.py` file, and the folder containing your cust
 
 You will need to commit each of the new files. It is good practice to write a description of the change each time you do a commit.
 
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/aac87c6b-f971-485d-87e8-f83ac3365d9a)
+
+Your repo should now look like this:
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/c97f6de4-f3f4-4863-94c8-0cb3a251bdf3)
+
 Once the files have all been added you should be ready to test the node pack. First disable your node pack in custom nodes by adding .disabled after the folder name.
 
 Then download the zip file from github, copy it to the custom_nodes folder and unzip it.
@@ -40,13 +46,17 @@ Next, start ComfyUI to check that the nodes load okay, then run your test workfl
 
 If all is good then you will be ready to make your repo public. Before doing this, check that the README file contains sufficent information to describe the nodes.
 
-You will also need to add a short repo description. This will get picked up by ComfyUI Manager.
+You should now be ready to make your nodes public. This is done under the Danger Zone in Settings.
 
-You should now be ready to make your nodes public.
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/e5ebcbbd-137f-4209-9d59-a1ab25eebb74)
 
 Once you move the repo to public you can add Wiki pages (see below).
 
-ComfyUI Manager will find your repothe next time it scans for new repos. You can check in the Manager the next day to see if it there. If it doesn't appear after a few days then check if there are any issues on ComfyUI Manager that may explain why it is not be loading. If there are no issues then you could raise an issue explaining that your project is not visible in the Manager after waiting several days.
+ComfyUI Manager will find your repo the next time it scans for new repos. You can check in the Manager the next day to see if it there. If it doesn't appear after a few days then check if there are any issues on ComfyUI Manager that may explain why it is not be loading. If there are no issues then you could raise an issue explaining that your project is not visible in the Manager after waiting several days.
+
+The description in ComfyUI Manager will correspond to the description in About in the top right corner of your repo main page.
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/e3c37030-a7d1-4352-9fef-7e1f9703280d)
 
 ***
 ### README.md File
