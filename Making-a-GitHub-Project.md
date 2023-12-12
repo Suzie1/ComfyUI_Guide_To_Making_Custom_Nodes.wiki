@@ -34,6 +34,8 @@ You should now be ready to make your nodes public.
 
 Once you move the project to public you can add Wiki pages (see below).
 
+ComfyUI Manager will find your project the next time it scans for new projects. You can check in the manager the next day to see if it there. If it doen't appear after a few days then check if there are any issues on ComfyUI Manager that explain why it may not be loading. If there are no issues then you could raise an issue explaining that your project is not visible in the Manager after several days.
+
 ***
 ### README.md File
 
