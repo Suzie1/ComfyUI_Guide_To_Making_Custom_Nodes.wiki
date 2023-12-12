@@ -28,7 +28,7 @@ Your repo, should now look like this:
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/82301d21-dd31-4bfc-a6bb-7875667463aa)
 
-Now you can drag in your `__init__.py` file and the folder containing your custom nodes.
+You can now drag in your `__init__.py` file, and the folder containing your custom nodes, into the file list panel or use the 'Add file' button.
 
 You will need to commit each of the new files. It is good practice to write a description of the change each time you do a commit.
 
