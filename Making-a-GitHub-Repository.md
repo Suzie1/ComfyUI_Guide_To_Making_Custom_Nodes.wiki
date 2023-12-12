@@ -16,7 +16,13 @@ Including 'ComfyUI' in the repo name may increase the chances of people finding 
 When you create the repo you first need to set the repo to private while you are assembling the content for the pack.
 You will also be given the option of creating a README file ([see below](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Making-a-GitHub-Project/_edit#readmemd-file)).
 
-Add a quick title and introduction for your repo. You edit the file later, or replace it entirely using your own README file.
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/fa58d845-e566-4017-b314-e8de40c6e51d)
+
+Add a title and an introduction for your repo. You edit the file later, or replace it entirely using your own README file.
+
+You can also select an open source license from the list of options available.
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/a8ad40de-1ab2-44fa-9134-53c3ffc74a7e)
 
 Now you can drag in your `__init__.py` file and the folder containing your custom nodes.
 
