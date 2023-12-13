@@ -4,7 +4,15 @@ At a high level nodes are structured into two main sections:
 > * core variables for the RETURN_TYPE, RETURN_NAME, FUNCTION and CATEGORY
 * a definition for main function with a return statement
 
-This is an example of the first section
+# Node Class - First Section
+
+This section configures:
+* the class name
+* the inputs and outups
+* the name of the main function
+* the location the node will appear in the node menu
+
+Example:
 ```
 class CR_ApplyControlNet:
 
@@ -21,15 +29,17 @@ class CR_ApplyControlNet:
     RETURN_TYPES = ("CONDITIONING", "STRING", )
     RETURN_NAMES = ("CONDITIONING", "show_help", )
     FUNCTION = "apply_controlnet"
-    CATEGORY = icons.get("Comfyroll/ControlNet")
+    CATEGORY = "Comfyroll/ControlNet"
 ```
 
-Some nodes are more complex than this but this structure is common to most nodes.
+Some nodes are more complex than this, but this structure is common to most nodes.
 
 ***
 ### **class name**
 
 Class names usually use the Upper Camel Case or Pascal Case naming convention.
+
+https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions
 
 Example class names:
 * CR_LatentInputSwitch
@@ -39,44 +49,65 @@ Example class names:
 * RgthreeLoraLoaderStack
 
 ***
+### INPUT_TYPES defintion
 
-@classmethod
-def INPUT_TYPES(s):
+The INPUT_TYPES definition must be preceeded by `@classmethod`.
+
+There are three types of inputs type:
 * required
 * optional
 * hidden
 
-***
+Required inputs must contain a valid value for the workflow to complete successully.
 
-RETURN TYPES
+Optional inputs do not require any input. They can be left blank without interrupting the workflow execution.
 
-* must match return in the function
-> RETURN_TYPES = ("LATENT",)
-
-***
-RETURN NAMES
-
-* required if output names are different to the output types
-> RETURN_TYPES = ("latent",)
+Hidden data types do not show as inputs on the nodes. Examples include inputs for the Prompt.
 
 ***
 
-**FUNCTION**
+### RETURN TYPES core variable
+
+Example:
+```
+    RETURN_TYPES = ("LATENT",)
+```
+
+RETURN_TYPES must match the return statement in the main function.
 
 ***
+### RETURN_NAMES core variable
 
-**CATEGORY**
+Example:
+```
+    RETURN_NAMES = ("latent",)
+```
 
-* CATEGORY = "Comfyroll/Utils/Logic"
+RETURN_NAMES are required if the labels on the outputs are different to the output data types.
+If the labels are the same then this variable is not required.
+
 ***
+### CATEGORY core variable
 
-**define function**
+Example:
+```
+    CATEGORY = "Comfyroll/ControlNet"
+```
 
-***
+# Function Definitions
 
-**return statement**
+The second part of the node class comprises the main function plus any sub-functions included in the class.
 
-* may use multiple returns but only one will execute
-* should be a tuple
-> (latent_out, )
+This second is WIP.
+
+### return statement
+
+Example:
+```
+    return (latent_out, )
+```
+
+* the main function may use multiple returns but only one will execute
+* in most cases this should be a tuple in the format
+
 
