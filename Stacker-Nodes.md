@@ -4,7 +4,7 @@ Stacker Nodes are a type of node that make it very easy to chain inputs together
 * The nodes usually look like tables or lists and have the same input and outputs allowing them to be chained together to combine the dataset into a single output.
 * They are generally paired with an 'Apply' node that processes the items in the table or list.
 
-**Example Stacker Nodes**
+**Example Stacker Node**
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/50b7c4bb-0b8b-48cc-8f2c-c37fd528da0d)
 
