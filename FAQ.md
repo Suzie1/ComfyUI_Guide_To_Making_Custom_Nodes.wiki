@@ -25,7 +25,7 @@ A. Normally you will need at least two files, one for the init and one for the n
 
 ***
 
-Q. Should do I put my custom nodes in a folder?
+Q. Should I put my custom nodes in a folder?
 
 A. The folder will be automatically created from your github project. The folder name will be the same as your github project name. ComfyUI Manager will automatically import from your main branch.
 
