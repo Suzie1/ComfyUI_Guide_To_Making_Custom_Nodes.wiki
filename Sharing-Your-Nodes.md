@@ -22,7 +22,7 @@ Steps
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/d02eb04b-e76a-4774-8fbc-48c57f75dcd2)
 
-**3. Make a new post in CivitAI**
+**3. Make a new post on CivitAI**
 
 * Use the 'Workflow' and 'Tool' categories
 * Add tags for 'ComfyUI' and 'Nodes'
