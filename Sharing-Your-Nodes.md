@@ -2,7 +2,7 @@ You can share you nodes in the following ways:
 * Make a post for you nodes on CivitAI
 * Make a post on [r/ComfyUI](https://www.reddit.com/r/comfyui/) on Reddit or on other AI related reddits
 * Make a post on X (Twitter) announcing your new node pack, and make posts each time you update it with new features
-* Make a demo workflow using the nodes and post it on CivitAI, OpenArt and ComfyUI Workflows
+* Make a demo workflow using the nodes and post it on [CivitAI](https://civitai.com/), [OpenArt](https://openart.ai/workflows/dev) and [Comfy Workflows](https://comfyworkflows.com/)
 
 ***
 ### CivitAI
