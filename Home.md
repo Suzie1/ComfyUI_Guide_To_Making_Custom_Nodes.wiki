@@ -18,6 +18,9 @@ This guide is intended for people getting started with making custom nodes in [C
 * [Sharing Your Nodes](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Sharing-Your-Nodes)
 * [ComfyUI Manager](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/ComfyUI-Manager)
 * [Data Types](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/Data-Types)
+
+**Other Useful Stuff**
+
 * [ComfyUI Workflow Resources](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/wiki/ComfyUI-Workflow-Resources)
 
 __Example custom node for switching between two latent inputs__
