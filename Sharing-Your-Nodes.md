@@ -9,7 +9,18 @@ You can share you nodes in the following ways:
 * Include screen snips of your nodes in the post or in the gallery on the post
 * Upload a zip file containing the nodes. This is the zip file from github. Before uploading you will need to rename the folder to remove -main from the folder name
 
-Add your files under manage Files
+Steps
+
+1. In GitHub, Download the Zip file under Code.
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/6d722530-df23-47b4-83de-07490f6abe30)
+
+2. In your zip application remove -main from the folder name in the zip file
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/d02eb04b-e76a-4774-8fbc-48c57f75dcd2)
+
+
+3. In CivitAI, the Zip file under Manage Files
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/16d3f2e0-6871-42e4-afad-aa44c78b1b9b)
 
