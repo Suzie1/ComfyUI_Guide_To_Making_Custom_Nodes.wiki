@@ -9,3 +9,10 @@ You can share you nodes in the following ways:
 * Include screen snips of your nodes in the post or in the gallery on the post
 * Upload a zip file containing the nodes. This is the zip file from github. Before uploading you will need to rename the folder to remove -main from the folder name
 
+Add your files under manage Files
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/16d3f2e0-6871-42e4-afad-aa44c78b1b9b)
+
+![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/9b43d6cd-dee5-4372-9b51-fb123728f8bc)
+
+
