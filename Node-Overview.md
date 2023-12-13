@@ -2,7 +2,7 @@ At a high level nodes are structured into two main sections:
 * the class name followed by 
 > * a definiton for the input types
 > * core variables for the RETURN_TYPE, RETURN_NAME, FUNCTION and CATEGORY
-* a definition for main function with a return statement
+* a definition for main function and any sub-functions local to the class
 
 # Node Class - First Section
 
@@ -96,7 +96,7 @@ Example:
 
 # Function Definitions
 
-The second part of the node class comprises the main function plus any sub-functions included in the class.
+The second part of the node class comprises the main function plus any sub-functions local to the class.
 
 This second is WIP.
 
