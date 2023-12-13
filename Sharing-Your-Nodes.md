@@ -22,14 +22,14 @@ Steps
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/d02eb04b-e76a-4774-8fbc-48c57f75dcd2)
 
-**3. Make a new post**
+**3. Make a new post in CivitAI**
 
 * Use the 'Workflow' and 'Tool' categories
 * Add tags for 'ComfyUI' and 'Nodes'
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/e08c5fe8-f8d2-4794-9b7b-55b926ee5d6b)
 
-**4. In CivitAI, the Zip file under Manage Files**
+**4. Upload your Zip file under Manage Files**
 
 ![image](https://github.com/Suzie1/ComfyUI_Guide_To_Making_Custom_Nodes/assets/42118269/16d3f2e0-6871-42e4-afad-aa44c78b1b9b)
 
