@@ -15,3 +15,5 @@ An unofficial, practical, collaborative Q&A to getting started developing custom
 ## YouTube Videos
 
 [Cody Sehl - How to make your own custom ComfyUI nodes](https://www.youtube.com/watch?v=tr_0qnwLQ0I)
+
+[Code Crafters Corner - Create Your Own Custom Nodes in ComfyUI](https://www.youtube.com/watch?v=RSp9_fh3JoI)
