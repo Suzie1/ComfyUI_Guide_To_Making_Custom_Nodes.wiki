@@ -23,6 +23,7 @@ YouTube channels:
 * [Olivio Sarikas](https://www.youtube.com/@OlivioSarikas)
 * [Scott Detweiler](https://www.youtube.com/@sedetweiler)
 * [Grockster](https://www.youtube.com/@GrocksterRox)
+* [A Latent Place](https://www.youtube.com/@ALatentPlace) German
 
 Social media:
 * [Reddit r/comfyui](https://www.reddit.com/r/comfyui/)
