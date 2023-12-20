@@ -24,7 +24,7 @@ YouTube channels:
 * [Scott Detweiler](https://www.youtube.com/@sedetweiler)
 * [Grockster](https://www.youtube.com/@GrocksterRox)
 * [A Latent Place](https://www.youtube.com/@ALatentPlace)   German language
-* [Ferniclestix](www.youtube.com/@ferniclestix)
+* [Ferniclestix](https://www.youtube.com/@ferniclestix)
 
 Social media:
 * [Reddit r/comfyui](https://www.reddit.com/r/comfyui/)
