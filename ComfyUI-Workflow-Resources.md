@@ -25,6 +25,7 @@ YouTube channels:
 * [Grockster](https://www.youtube.com/@GrocksterRox)
 * [A Latent Place](https://www.youtube.com/@ALatentPlace)   German language
 * [Ferniclestix](https://www.youtube.com/@ferniclestix)
+* [House of Dim](https://www.youtube.com/@houseofdim)
 
 Social media:
 * [Reddit r/comfyui](https://www.reddit.com/r/comfyui/)
