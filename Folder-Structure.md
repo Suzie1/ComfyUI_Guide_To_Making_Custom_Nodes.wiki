@@ -7,7 +7,7 @@ Here is an example folder structure:
 ***
 ### nodes folder
 
-This folder may contain multiple node files. In a small node pack a dingle file will normally be fine, but in larger node packs you may want to organise nodes into different files by type or function.
+This folder may contain multiple node files. In a small node pack a single file will normally be fine, but in larger node packs you may want to organise nodes into different files by type or function.
 
 This folder can also contain files for functions that are shared by multiple nodes.
 
